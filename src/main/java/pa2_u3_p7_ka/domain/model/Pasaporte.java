@@ -30,7 +30,7 @@ public class Pasaporte {
     private LocalDate fechaEmision;
 
     //relacion uno a uno 
-    @OneToOne(cascade = {CascadeType.PERSIST}, fetch = FetchType.EAGER)
+    @OneToOne(cascade = {CascadeType.PERSIST}, fetch = FetchType.LAZY)
     @JoinColumn(name = "pasa_id_persona")
     private Persona persona;
 
